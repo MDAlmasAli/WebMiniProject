@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | MD Almas Ali</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html">MD Almas Ali</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="page-heading">
+      <h1>Projects and interests</h1>
+      <p class="intro">Here’s what I built for my mini project and a closer look at my interests in programming, video editing, and club activities.</p>
+    </section>
+    <section class="panel project-summary" id="portfolio-project" aria-labelledby="portfolio-project-title">
+      <h2 id="portfolio-project-title">Personal portfolio website</h2>
+      <p>I built this four-page site for my mini project. The aim was to present my background, academic results, and interests in a format that’s easy to browse on a computer or phone.</p>
+      <ul class="skills">
+        <li><strong>HTML</strong> structures the navigation, academic results table, video players, and contact form.</li>
+        <li><strong>CSS</strong> gives all four pages a consistent look and rearranges the layout on smaller screens.</li>
+        <li><strong>JavaScript</strong> takes the details entered in the contact form and puts them into an email draft for the visitor to review.</li>
+      </ul>
+    </section>
+    <h2 class="section-title">Other interests</h2>
+    <div>
+      <article class="project-entry">
+        <figure>
+          <img src="assets/code-illustration.webp" alt="Illustration of a code editor window" width="720" height="480" decoding="async">
+        </figure>
+        <div>
+          <h3>Programming</h3>
+          <p>I like learning programming languages by writing small programs. A problem is easier to work through when I can decide what goes in, what should come out, and which cases I need to test.</p>
+          <p>For this portfolio, a good example was checking how the contact form handles a message when the visitor leaves the optional fields blank.</p>
+        </div>
+      </article>
+      <article class="project-entry">
+        <figure>
+          <img src="assets/timeline-illustration.webp" alt="Illustration of clips on a video editing timeline" width="720" height="480" decoding="async">
+        </figure>
+        <div>
+          <h3>Video editing</h3>
+          <p>I enjoy cutting clips together and finding a pace that fits the video. I’m interested in how the order of shots and the timing of a title can make a sequence clearer.</p>
+          <p>The <a href="#editing-video-title">timeline demo below</a> shows how separate tracks let clips and titles appear at the same time.</p>
+        </div>
+      </article>
+      <article class="project-entry">
+        <figure>
+          <img src="assets/club-illustration.webp" alt="Illustration of a planning board with colorful sticky notes" width="720" height="480" decoding="async">
+        </figure>
+        <div>
+          <h3>Club activities</h3>
+          <p>I like the planning side of club activities. That can mean turning an idea into a list of tasks, deciding what needs to happen first, and checking what’s still left to do.</p>
+          <p>I’m interested in how teams share responsibilities and keep everyone informed when plans change.</p>
+        </div>
+      </article>
+    </div>
+    <section class="video-section" aria-labelledby="editing-video-title">
+      <div>
+        <h2 id="editing-video-title">An editing timeline in motion</h2>
+        <p>This short animation shows a playhead moving through clips and title overlays.</p>
+      </div>
+      <video controls playsinline preload="none" width="800" height="450"
+        poster="assets/editing-timeline.webp" aria-labelledby="editing-video-title">
+        <source src="assets/editing-timeline.mp4" type="video/mp4">
+        <a href="assets/editing-timeline.mp4">Open the timeline video</a>
+      </video>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell">&copy; 2026 MD Almas Ali</div>
+  </footer>
+</body>
+</html>
